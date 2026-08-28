@@ -22,6 +22,7 @@ A simple, beautiful Windows app to instantly switch your active power plan right
 ## Features
 
 * **Fully Portable (Single File)**: Just download and run the `.exe` file! No installer, no setup, and no extra files or folders needed. You can put it anywhere (Desktop, Documents, etc.).
+* **Customizable Timeouts**: Click the edit button on any power plan to customize its sleep and display turn-off timeouts (for both On Battery and Plugged In) and save immediately.
 * **Simple Tray Access**: Right-click the icon in your system tray to quickly switch plans without opening the main window.
 * **"Ultimate Performance" Auto-Unlock**: If your PC is missing Windows' hidden "Ultimate Performance" plan, the app automatically unlocks it for you.
 * **Lightweight**: Built to be fast. Uses almost zero CPU resources and less than 15MB of RAM.
