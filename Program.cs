@@ -5,9 +5,19 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
 using System.IO;
+using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using Microsoft.Win32;
+
+[assembly: AssemblyTitle("PowerPlan Switcher")]
+[assembly: AssemblyDescription("Fast, beautiful Windows Power Plan Switcher and Manager")]
+[assembly: AssemblyCompany("Nipun Yatawara")]
+[assembly: AssemblyProduct("PowerPlan Switcher")]
+[assembly: AssemblyCopyright("Copyright © 2026 Nipun Yatawara")]
+[assembly: AssemblyVersion("1.2.0.0")]
+[assembly: AssemblyFileVersion("1.2.0.0")]
+[assembly: AssemblyInformationalVersion("1.2")]
 
 namespace PowerModeSwitcher
 {

@@ -47,7 +47,14 @@ A simple, beautiful Windows app to instantly switch your active power plan right
 
 ---
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for detailed release history and changes.
+
+---
+
 ## License
 
 This project is open-source and available under the MIT License.
+
 
