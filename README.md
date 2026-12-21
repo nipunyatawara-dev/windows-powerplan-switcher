@@ -1,14 +1,13 @@
 # Windows PowerPlan Switcher
 
-A simple, beautiful Windows app to instantly switch your active power plan right from your system tray or a clean interface.
+A fast, lightweight, portable Windows app to instantly switch power plans, manage Windows 11 Power Modes, toggle Keep Awake, and customize plan settings right from your system tray or a clean interface.
 
 <p align="center">
   <img src="Assets/appicon.png" alt="PowerPlan Switcher Interface" width="150" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3);" />
 </p>
 
-
 <p align="center">
-  <a href="https://github.com/nipunyatawara-dev/windows-powerplan-switcher/releases">
+  <a href="https://github.com/nipunyatawara-dev/windows-powerplan-switcher/releases/latest">
     <img src="Assets/download-button.svg" alt="Download for Windows" width="200" />
   </a>
 </p>
@@ -21,17 +20,21 @@ A simple, beautiful Windows app to instantly switch your active power plan right
 
 ## Features
 
-* **Fully Portable (Single File)**: Just download and run the `.exe` file! No installer, no setup, and no extra files or folders needed. You can put it anywhere (Desktop, Documents, etc.).
-* **Customizable Timeouts**: Click the edit button on any power plan to customize its sleep and display turn-off timeouts (for both On Battery and Plugged In) and save immediately.
-* **Simple Tray Access**: Right-click the icon in your system tray to quickly switch plans without opening the main window.
-* **"Ultimate Performance" Auto-Unlock**: If your PC is missing Windows' hidden "Ultimate Performance" plan, the app automatically unlocks it for you.
-* **Lightweight**: Built to be fast. Uses almost zero CPU resources and less than 15MB of RAM.
-* **Dynamic Taskbar & System Tray Icons**: The app's taskbar and system tray icons change in real-time to match whatever power plan you choose.
+* **Fully Portable (Single File, ~265 KB)**: Just download and run `PowerPlan Switcher.exe` — no installer, no setup, and no extra files required. Optionally switch between Windows Registry and portable JSON (`PowerPlanSwitcher.config.json`) storage with one click.
+* **Dynamic Custom & OEM Power Plans**: Automatically discovers and lists custom or manufacturer power schemes alongside Power Saver, Balanced, High Performance, and Ultimate Performance.
+* **Windows 11 Power Mode Support**: Switch Windows 11 Power Mode overlays (*Best Power Efficiency*, *Balanced*, *Best Performance*) directly from the system tray submenu.
+* **Keep Awake (Caffeine) Toggle**: Click the coffee mug icon in the header (or right-click / use the tray menu) to prevent display sleep and system standby indefinitely or on a timer (`30m`, `1h`, `2h`).
+* **Expanded Plan Settings Editor**: Click the edit icon on any plan (or press `E` / `F2`) to customize Display, Sleep, and Hibernate timeouts (with custom minute values), CPU Min/Max Processor State sliders, Lid Close Action on laptops, and Reset to Defaults — applied immediately via native Win32 `powrprof.dll` APIs.
+* **Tray-Anchored Flyout Mode & Quick Tray Access**: Single-click the tray icon to open the switcher (optionally anchored near your taskbar as an auto-hiding flyout), or right-click for instant plan, Power Mode, and Keep Awake controls.
+* **"Ultimate Performance" Auto-Unlock**: Automatically detects and unlocks Windows' hidden Ultimate Performance scheme across all Windows locales.
+* **Ultra-Lightweight & Zero Polling**: Uses native Win32 event watchers instead of background polling — `0%` idle CPU usage and under `3 MB` RAM while idling in the system tray.
+* **Modern Windows UI & High-DPI Support**: Real-time Windows Light & Dark mode adaptation (including title bar, tray menu, and tooltips), Per-Monitor V2 DPI scaling, keyboard navigation, and dynamic taskbar & tray icons.
+
 ---
+
 ## Application UI
 
 <p align="center">
-  
   <img src="Assets/dark-screenshot.png" alt="PowerPlan Switcher dark mode Interface" width="400" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3);" />
 </p>
 
@@ -39,11 +42,26 @@ A simple, beautiful Windows app to instantly switch your active power plan right
 
 ## How to Use
 
-1. Head over to the **[Releases](https://github.com/nipunyatawara-dev/windows-powerplan-switcher/releases)** tab.
+1. Head over to the **[Releases](https://github.com/nipunyatawara-dev/windows-powerplan-switcher/releases/latest)** page.
 2. Download `PowerPlan Switcher.exe`.
 3. Double-click the file to launch it!
 
-*Tip: You can check "Start with Windows" inside the app to let it run quietly in the background in your system tray whenever you log in.*
+*Tips:*
+* Enable **Start with Windows (Minimized)** to run silently in your system tray at login.
+* Enable **Tray Flyout Mode** to dock the window cleanly near your taskbar and auto-hide when clicking away.
+* Right-click the **Keep Awake** mug icon to pick a timed preset (`30m`, `1h`, `2h`) or toggle indefinitely with a left-click.
+
+---
+
+## Building from Source
+
+No Visual Studio or .NET SDK install is required — the build script compiles directly using Windows' built-in `.NET Framework 4.x` C# compiler (`csc.exe`):
+
+```powershell
+.\build.ps1
+```
+
+This compiles `src/` into a standalone `PowerPlan Switcher.exe` in the repository root.
 
 ---
 
@@ -56,5 +74,3 @@ See [CHANGELOG.md](CHANGELOG.md) for detailed release history and changes.
 ## License
 
 This project is open-source and available under the MIT License.
-
-
