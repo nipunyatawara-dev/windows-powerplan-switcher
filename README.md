@@ -35,7 +35,13 @@ A fast, lightweight, portable Windows app to instantly switch power plans, manag
 ## Application UI
 
 <p align="center">
-  <img src="Assets/dark-screenshot.png" alt="PowerPlan Switcher dark mode Interface" width="400" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3);" />
+  <img src="Assets/dark-screenshot.png" alt="PowerPlan Switcher Dark Mode" width="380" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="Assets/light-screenshot.png" alt="PowerPlan Switcher Light Mode" width="380" />
+</p>
+
+<p align="center">
+  <img src="Assets/edit-plan-dark.png" alt="Edit Plan Settings Dialog" width="380" />
 </p>
 
 ---
