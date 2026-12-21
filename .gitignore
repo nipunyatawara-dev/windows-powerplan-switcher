@@ -2,6 +2,8 @@
 *.exe
 *.dll
 *.pdb
+bin/
+obj/
 
 # Archives
 *.zip
@@ -21,3 +23,4 @@ ehthumbs_vista.db
 .system_generated/
 scratch/
 test_run/
+PowerPlanSwitcher.config.json

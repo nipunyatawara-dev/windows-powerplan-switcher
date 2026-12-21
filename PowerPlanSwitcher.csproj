@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>PowerPlan Switcher</AssemblyName>
+    <RootNamespace>PowerPlanSwitcher</RootNamespace>
+    <LangVersion>5</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <WarningLevel>4</WarningLevel>
+    <Optimize>true</Optimize>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="icons\power-saver.png">
+      <LogicalName>PowerPlanSwitcher.icons.power-saver.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="icons\balanced.png">
+      <LogicalName>PowerPlanSwitcher.icons.balanced.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="icons\high-performance.png">
+      <LogicalName>PowerPlanSwitcher.icons.high-performance.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="icons\ultimate-performance.png">
+      <LogicalName>PowerPlanSwitcher.icons.ultimate-performance.png</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
